@@ -1,5 +1,3 @@
-# Yixin Zhang's Page
-
 Hello, welcome to Yixin Zhang's page! I'd like to present a part of ***Inception*** here. 
 
 ## Inception
