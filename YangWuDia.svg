@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.0//EN" "http://www.w3.org/TR/2001/PR-SVG-20010719/DTD/svg10.dtd">
+<svg width="23cm" height="23cm" viewBox="60 74 451 459" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <g>
+    <rect style="fill: #ffffff" x="135" y="75" width="172" height="63"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="135" y="75" width="172" height="63"/>
+  </g>
+  <g>
+    <rect style="fill: #ffffff" x="135.6" y="227.8" width="173.4" height="76.2"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="135.6" y="227.8" width="173.4" height="76.2"/>
+  </g>
+  <g>
+    <rect style="fill: #ffffff" x="140.9" y="465.7" width="158" height="66"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="140.9" y="465.7" width="158" height="66"/>
+  </g>
+  <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="144" y="104">
+    <tspan x="144" y="104">   system requests for </tspan>
+    <tspan x="144" y="120">username and password</tspan>
+  </text>
+  <g>
+    <line style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x1="221" y1="138" x2="221.893" y2="219.265"/>
+    <polygon style="fill: #000000" points="221.975,226.764 216.866,216.82 221.893,219.265 226.865,216.71 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="221.975,226.764 216.866,216.82 221.893,219.265 226.865,216.71 "/>
+  </g>
+  <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="231" y="181">
+    <tspan x="231" y="181">Users type in their username and password</tspan>
+  </text>
+  <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="144.6" y="262.8">
+    <tspan x="144.6" y="262.8">  system verifies their </tspan>
+    <tspan x="144.6" y="278.8">username and password</tspan>
+  </text>
+  <g>
+    <polygon style="fill: #ffffff" points="220.893,343.893 277,377.947 220.893,412 164.787,377.947 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="220.893,343.893 277,377.947 220.893,412 164.787,377.947 "/>
+    <text font-size="12.7998" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:normal" x="220.893" y="381.847">
+      <tspan x="220.893" y="381.847"></tspan>
+    </text>
+  </g>
+  <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="206.893" y="381.947">
+    <tspan x="206.893" y="381.947">Valid?</tspan>
+  </text>
+  <g>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="164.787,377.947 61,377.947 61,106.5 125.264,106.5 "/>
+    <polygon style="fill: #000000" points="132.764,106.5 122.764,111.5 125.264,106.5 122.764,101.5 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="132.764,106.5 122.764,111.5 125.264,106.5 122.764,101.5 "/>
+  </g>
+  <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="65" y="248">
+    <tspan x="65" y="248">No</tspan>
+  </text>
+  <g>
+    <line style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x1="222.3" y1="304" x2="221.236" y2="334.163"/>
+    <polygon style="fill: #000000" points="220.972,341.659 216.328,331.489 221.236,334.163 226.321,331.841 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="220.972,341.659 216.328,331.489 221.236,334.163 226.321,331.841 "/>
+  </g>
+  <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="169.9" y="494.7">
+    <tspan x="169.9" y="494.7">Users access the</tspan>
+    <tspan x="169.9" y="510.7">    main page</tspan>
+  </text>
+  <g>
+    <line style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x1="220.893" y1="412" x2="220.08" y2="455.966"/>
+    <polygon style="fill: #000000" points="219.941,463.464 215.127,453.374 220.08,455.966 225.125,453.559 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="219.941,463.464 215.127,453.374 220.08,455.966 225.125,453.559 "/>
+  </g>
+  <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="229" y="439">
+    <tspan x="229" y="439">Yes</tspan>
+  </text>
+</svg>
